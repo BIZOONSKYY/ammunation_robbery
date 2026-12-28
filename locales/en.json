@@ -1,0 +1,74 @@
+{
+  "target": {
+    "start": "Start",
+    "cut_power": "Disable the alarm",
+    "case": "Smash the display case",
+    "register": "Empty the till"
+  },
+  "info": { 
+    "police_alert": "Someone is tampering with an Ammu-Nation electrical box",
+    "robbery_alert": "Ammu-Nation robbery",
+    "case": "Taking things out of the case",
+    "register": "Emptying the till"
+  },
+  "success": {
+    "chosen": "Target: Ammu-Nation %s. The electrical box is marked on your map.",
+    "power_off": "The alarm is off for %s min. The cases and the till are yours.",
+    "looted": "You take: %s x%s"
+  },
+  "error": {
+    "no_jammer": "You need a jammer. Ask the homeless man digging through the trash.",
+    "no_police": "There are not enough police officers on duty",
+    "no_contract": "The job has expired. Go back to the contact.",
+    "reserved": "Someone else is already working on this shop",
+    "cooldown": "This shop was hit recently, it is too hot",
+    "locked": "The box has locked itself. Try again in %s s.",
+    "looted": "There is nothing left here",
+    "occupied": "Someone is already robbing this",
+    "power_back": "The alarm is back on",
+    "failed": "You failed to disable the alarm",
+    "canceled": "Canceled"
+  },
+  "map": {
+    "title": "Which Ammu-Nation?",
+    "hint": "Drag to turn the city. Scroll to zoom.",
+    "you": "You are here",
+    "distance": "%s m away",
+    "free": "Available",
+    "chosen": "Your target",
+    "reserved": "Taken by someone else",
+    "cooldown": "Available in %s min",
+    "choose": "Choose this shop",
+    "need_jammer": "You need a jammer for the box",
+    "has_jammer": "You have a jammer",
+    "close": "Close",
+    "frequency": "Radio alarm",
+    "frequency_info": "The box keeps sending a signal to security. Jam it with the same wave.",
+    "wires": "Tangled wires",
+    "wires_info": "An old installation. Cut the right wires before anyone notices.",
+    "memory": "Block memory",
+    "memory_info": "A new switchboard. Remember which blocks light up and click them from memory."
+  },
+  "game": {
+    "cancel": "Esc: cancel",
+    "won": "Alarm off",
+    "lost": "The box has locked itself",
+    "timeout": "Out of time",
+    "frequency_title": "Jam the alarm signal",
+    "frequency_hint": "Lay the orange wave over the grey one. The better they match, the flatter the bottom line.",
+    "frequency_hold": "Hold it, the signal is fading",
+    "frequency_next": "Jammed. The box is changing the channel.",
+    "frequency_signal": "Alarm signal and jammer wave",
+    "frequency_result": "What security hears",
+    "frequency_frequency": "Frequency",
+    "frequency_amplitude": "Strength",
+    "frequency_phase": "Shift",
+    "wires_title": "Cut the right wires",
+    "wires_hint": "Find the wire leading to the lit lamp and click its end on the left.",
+    "wires_mistake": "Wrong wire! One more mistake locks the box.",
+    "memory_title": "Remember the blocks",
+    "memory_hint": "Remember which blocks are lit.",
+    "memory_pick": "Click the same blocks, in any order.",
+    "memory_mistake": "Wrong block. Mistakes left: %s"
+  }
+}

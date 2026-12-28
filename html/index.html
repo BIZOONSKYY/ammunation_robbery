@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ammu-Nation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main id="map" class="window map" hidden>
+        <div id="viewport" class="viewport">
+            <canvas id="city"></canvas>
+            <svg id="beams" class="beams" aria-hidden="true"></svg>
+            <div id="pins"></div>
+            <p id="map-hint" class="map-hint"></p>
+        </div>
+        <aside>
+            <header>
+                <h1 id="map-title"></h1>
+                <button id="map-close" class="close" type="button"><i class="icon icon-x"></i></button>
+            </header>
+            <div id="stores" class="stores"></div>
+            <div id="details" class="details" aria-live="polite">
+                <h2 id="lock-name"></h2>
+                <p id="lock-info"></p>
+                <p id="jammer" class="jammer"></p>
+            </div>
+            <button id="choose" class="primary" type="button"></button>
+        </aside>
+    </main>
+
+    <main id="game" class="window game" hidden>
+        <header>
+            <h1 id="game-title"></h1>
+            <output id="clock" class="clock"></output>
+        </header>
+        <div class="timer"><div id="timer"></div></div>
+        <div id="board" class="board"></div>
+        <footer>
+            <p id="game-hint" role="status"></p>
+            <p id="game-cancel" class="muted"></p>
+        </footer>
+    </main>
+
+    <script src="common.js"></script>
+    <script src="map.js"></script>
+    <script src="frequency.js"></script>
+    <script src="wires.js"></script>
+    <script src="memory.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
