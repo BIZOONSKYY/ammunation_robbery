@@ -19,8 +19,8 @@ Police alerts are sent with the `police:server:policeAlert` event (`qbx_police`)
 
 ## Installation
 
-1. Download the ZIP (Code > Download ZIP), rename the folder from `ammunation_robbery-main` to `ammunation_robbery`
-   and copy it to your resources.
+1. Download `ammunation_robbery.zip` from [Releases](https://github.com/BIZOONSKYY/ammunation_robbery/releases/latest)
+   and copy the `ammunation_robbery` folder to your resources.
 2. Copy both pictures from `install/images` to `ox_inventory/web/images`.
 3. Add the items from `install/items.lua` to `ox_inventory/data/items.lua`.
 4. Add the shop from `install/shop.lua` to `ox_inventory/data/shops.lua`.
